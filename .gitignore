@@ -29,3 +29,5 @@ evals/results/*.json
 deploy/.secrets.env
 .neon
 .env.local
+
+.vercel
