@@ -38,6 +38,13 @@ fi
 aws ecr put-lifecycle-policy --repository-name "$FUNCTION" --region "$REGION" --lifecycle-policy-text \
   '{"rules":[{"rulePriority":1,"description":"keep last 3","selection":{"tagStatus":"any","countType":"imageCountMoreThan","countNumber":3},"action":{"type":"expire"}}]}' >/dev/null
 
+# Let the Lambda service (only for this account's function) pull the image.
+aws ecr set-repository-policy --repository-name "$FUNCTION" --region "$REGION" --policy-text "{
+  \"Version\":\"2012-10-17\",\"Statement\":[{\"Sid\":\"LambdaPull\",\"Effect\":\"Allow\",
+  \"Principal\":{\"Service\":\"lambda.amazonaws.com\"},
+  \"Action\":[\"ecr:BatchGetImage\",\"ecr:GetDownloadUrlForLayer\"],
+  \"Condition\":{\"StringLike\":{\"aws:sourceArn\":\"arn:aws:lambda:$REGION:$ACCOUNT:function:*\"}}}]}" >/dev/null
+
 # 3. Private S3 bucket for receipts (SSE-S3 encryption is the default for new buckets).
 if ! exists aws s3api head-bucket --bucket "$BUCKET"; then
   if [ "$REGION" = "us-east-1" ]; then
