@@ -27,3 +27,5 @@ evals/results/*.json
 
 # Deploy secrets you fill in locally (pushed to GitHub by deploy/push-secrets.sh)
 deploy/.secrets.env
+.neon
+.env.local
