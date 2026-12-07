@@ -1,0 +1,7532 @@
+[
+ {
+  "id": "clean-food-0",
+  "tag": "clean",
+  "expected_decision": "approve",
+  "violation": null,
+  "hard_rule": false,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 200
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Pizza for our general body meeting",
+   "event": "General Body Meeting",
+   "amount_claimed": 50.83,
+   "attendees": 12,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Domino's Pizza",
+   "date": "2026-11-19",
+   "receipt_number": "258176",
+   "subtotal": 47.95,
+   "tax": 2.88,
+   "tip": null,
+   "total": 50.83,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Large pepperoni pizza x3",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 41.97,
+     "item_type": "food"
+    },
+    {
+     "description": "2L soda x2",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 5.98,
+     "item_type": "food"
+    }
+   ]
+  }
+ },
+ {
+  "id": "clean-food-1",
+  "tag": "clean",
+  "expected_decision": "approve",
+  "violation": null,
+  "hard_rule": false,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 450
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Dinner for officer planning session",
+   "event": "Officer retreat",
+   "amount_claimed": 127.2,
+   "attendees": 10,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Chipotle Mexican Grill",
+   "date": "2026-11-28",
+   "receipt_number": "175954",
+   "subtotal": 120.0,
+   "tax": 7.2,
+   "tip": null,
+   "total": 127.2,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Burrito bowl catering (10)",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 120.0,
+     "item_type": "food"
+    }
+   ]
+  }
+ },
+ {
+  "id": "clean-food-2",
+  "tag": "clean",
+  "expected_decision": "approve",
+  "violation": null,
+  "hard_rule": false,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 450
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Snacks for weekly study night",
+   "event": "Study night",
+   "amount_claimed": 34.41,
+   "attendees": 15,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Giant Food",
+   "date": "2026-11-26",
+   "receipt_number": "483452",
+   "subtotal": 32.46,
+   "tax": 1.95,
+   "tip": null,
+   "total": 34.41,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Chips variety pack",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 14.99,
+     "item_type": "food"
+    },
+    {
+     "description": "Cookies",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 9.98,
+     "item_type": "food"
+    },
+    {
+     "description": "Juice boxes",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 7.49,
+     "item_type": "food"
+    }
+   ]
+  }
+ },
+ {
+  "id": "clean-food-3",
+  "tag": "clean",
+  "expected_decision": "approve",
+  "violation": null,
+  "hard_rule": false,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Breakfast for the hackathon volunteers",
+   "event": "Bitcamp volunteer shift",
+   "amount_claimed": 58.27,
+   "attendees": 9,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Panera Bread",
+   "date": "2026-11-28",
+   "receipt_number": "632084",
+   "subtotal": 54.97,
+   "tax": 3.3,
+   "tip": null,
+   "total": 58.27,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Bagel dozen x2",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 31.98,
+     "item_type": "food"
+    },
+    {
+     "description": "Coffee box",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 22.99,
+     "item_type": "food"
+    }
+   ]
+  }
+ },
+ {
+  "id": "clean-food-4",
+  "tag": "clean",
+  "expected_decision": "approve",
+  "violation": null,
+  "hard_rule": false,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 200
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Cookies for the welcome-back social",
+   "event": "Welcome-back social",
+   "amount_claimed": 66.25,
+   "attendees": 30,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Insomnia Cookies",
+   "date": "2026-11-28",
+   "receipt_number": "190122",
+   "subtotal": 62.5,
+   "tax": 3.75,
+   "tip": null,
+   "total": 66.25,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Cookie tray (50)",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 62.5,
+     "item_type": "food"
+    }
+   ]
+  }
+ },
+ {
+  "id": "clean-food-5",
+  "tag": "clean",
+  "expected_decision": "approve",
+  "violation": null,
+  "hard_rule": false,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Refreshments for the charity 5K",
+   "event": "Charity 5K",
+   "amount_claimed": 47.67,
+   "attendees": 25,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Costco Wholesale",
+   "date": "2026-11-16",
+   "receipt_number": "173248",
+   "subtotal": 44.97,
+   "tax": 2.7,
+   "tip": null,
+   "total": 47.67,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Water bottles 40pk",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 5.99,
+     "item_type": "food"
+    },
+    {
+     "description": "Granola bars",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 13.99,
+     "item_type": "food"
+    },
+    {
+     "description": "Fruit platter",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 24.99,
+     "item_type": "food"
+    }
+   ]
+  }
+ },
+ {
+  "id": "clean-food-6",
+  "tag": "clean",
+  "expected_decision": "approve",
+  "violation": null,
+  "hard_rule": false,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 200
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Pizza for movie night",
+   "event": "Movie night",
+   "amount_claimed": 67.8,
+   "attendees": 18,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Ledo Pizza",
+   "date": "2026-11-27",
+   "receipt_number": "677814",
+   "subtotal": 63.96,
+   "tax": 3.84,
+   "tip": null,
+   "total": 67.8,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Large cheese pizza x4",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 63.96,
+     "item_type": "food"
+    }
+   ]
+  }
+ },
+ {
+  "id": "clean-food-7",
+  "tag": "clean",
+  "expected_decision": "approve",
+  "violation": null,
+  "hard_rule": false,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 450
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Lunch for guest speaker event",
+   "event": "Speaker series",
+   "amount_claimed": 93.28,
+   "attendees": 8,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Sweetgreen",
+   "date": "2026-11-28",
+   "receipt_number": "967017",
+   "subtotal": 88.0,
+   "tax": 5.28,
+   "tip": null,
+   "total": 93.28,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Salad catering",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 88.0,
+     "item_type": "food"
+    }
+   ]
+  }
+ },
+ {
+  "id": "clean-supplies-0",
+  "tag": "clean",
+  "expected_decision": "approve",
+  "violation": null,
+  "hard_rule": false,
+  "expected_category": "Supplies",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 120
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Supplies for club office",
+   "event": "Office restock",
+   "amount_claimed": 49.27,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Staples",
+   "date": "2026-11-26",
+   "receipt_number": "334083",
+   "subtotal": 46.48,
+   "tax": 2.79,
+   "tip": null,
+   "total": 49.27,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Printer paper 5 reams",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 34.99,
+     "item_type": "supplies"
+    },
+    {
+     "description": "Sharpie markers 12pk",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 11.49,
+     "item_type": "supplies"
+    }
+   ]
+  }
+ },
+ {
+  "id": "clean-supplies-1",
+  "tag": "clean",
+  "expected_decision": "approve",
+  "violation": null,
+  "hard_rule": false,
+  "expected_category": "Supplies",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Craft supplies for the tabling booth",
+   "event": "First Look Fair",
+   "amount_claimed": 22.65,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Target",
+   "date": "2026-11-09",
+   "receipt_number": "711316",
+   "subtotal": 21.37,
+   "tax": 1.28,
+   "tip": null,
+   "total": 22.65,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Poster board x10",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 12.9,
+     "item_type": "supplies"
+    },
+    {
+     "description": "Tape and glue",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 8.47,
+     "item_type": "supplies"
+    }
+   ]
+  }
+ },
+ {
+  "id": "clean-supplies-2",
+  "tag": "clean",
+  "expected_decision": "approve",
+  "violation": null,
+  "hard_rule": false,
+  "expected_category": "Supplies",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 60
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Decorations for the cultural night",
+   "event": "Cultural Night",
+   "amount_claimed": 42.32,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Michaels",
+   "date": "2026-11-11",
+   "receipt_number": "713984",
+   "subtotal": 39.92,
+   "tax": 2.4,
+   "tip": null,
+   "total": 42.32,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Balloons and streamers",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 23.96,
+     "item_type": "supplies"
+    },
+    {
+     "description": "Table cloths x4",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 15.96,
+     "item_type": "supplies"
+    }
+   ]
+  }
+ },
+ {
+  "id": "clean-supplies-3",
+  "tag": "clean",
+  "expected_decision": "approve",
+  "violation": null,
+  "hard_rule": false,
+  "expected_category": "Supplies",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Materials for the robotics build session",
+   "event": "Build night",
+   "amount_claimed": 27.51,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Home Depot",
+   "date": "2026-11-28",
+   "receipt_number": "331821",
+   "subtotal": 25.95,
+   "tax": 1.56,
+   "tip": null,
+   "total": 27.51,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Zip ties",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 6.98,
+     "item_type": "supplies"
+    },
+    {
+     "description": "Extension cord",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 18.97,
+     "item_type": "supplies"
+    }
+   ]
+  }
+ },
+ {
+  "id": "clean-supplies-4",
+  "tag": "clean",
+  "expected_decision": "approve",
+  "violation": null,
+  "hard_rule": false,
+  "expected_category": "Supplies",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 60
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Name badges for the conference we're hosting",
+   "event": "Regional conference",
+   "amount_claimed": 32.84,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Amazon.com",
+   "date": "2026-11-12",
+   "receipt_number": "239643",
+   "subtotal": 30.98,
+   "tax": 1.86,
+   "tip": null,
+   "total": 32.84,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Name badges 100pk",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 13.99,
+     "item_type": "supplies"
+    },
+    {
+     "description": "Lanyards 50pk",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 16.99,
+     "item_type": "supplies"
+    }
+   ]
+  }
+ },
+ {
+  "id": "clean-travel-0",
+  "tag": "clean",
+  "expected_decision": "approve",
+  "violation": null,
+  "hard_rule": false,
+  "expected_category": "Travel",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Gas for driving to the regional competition",
+   "event": "Regional competition",
+   "amount_claimed": 44.52,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Shell",
+   "date": "2026-11-23",
+   "receipt_number": "251262",
+   "subtotal": 44.52,
+   "tax": 0.0,
+   "tip": null,
+   "total": 44.52,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Unleaded fuel 12.4 gal",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 44.52,
+     "item_type": "travel"
+    }
+   ]
+  }
+ },
+ {
+  "id": "clean-travel-1",
+  "tag": "clean",
+  "expected_decision": "approve",
+  "violation": null,
+  "hard_rule": false,
+  "expected_category": "Travel",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Ride to the train for the conference",
+   "event": "Philly conference",
+   "amount_claimed": 27.4,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Uber",
+   "date": "2026-11-21",
+   "receipt_number": "223514",
+   "subtotal": 27.4,
+   "tax": 0.0,
+   "tip": null,
+   "total": 27.4,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Trip: College Park to Union Station",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 27.4,
+     "item_type": "travel"
+    }
+   ]
+  }
+ },
+ {
+  "id": "clean-travel-2",
+  "tag": "clean",
+  "expected_decision": "approve",
+  "violation": null,
+  "hard_rule": false,
+  "expected_category": "Travel",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Train tickets for two delegates",
+   "event": "Model UN conference",
+   "amount_claimed": 98.0,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Amtrak",
+   "date": "2026-11-20",
+   "receipt_number": "423466",
+   "subtotal": 98.0,
+   "tax": 0.0,
+   "tip": null,
+   "total": 98.0,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Northeast Regional NYP-WAS x2",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 98.0,
+     "item_type": "travel"
+    }
+   ]
+  }
+ },
+ {
+  "id": "clean-travel-3",
+  "tag": "clean",
+  "expected_decision": "approve",
+  "violation": null,
+  "hard_rule": false,
+  "expected_category": "Travel",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Parking at the competition venue",
+   "event": "Regional competition",
+   "amount_claimed": 18.0,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "SpotHero",
+   "date": "2026-11-21",
+   "receipt_number": "955770",
+   "subtotal": 18.0,
+   "tax": 0.0,
+   "tip": null,
+   "total": 18.0,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Event parking",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 18.0,
+     "item_type": "travel"
+    }
+   ]
+  }
+ },
+ {
+  "id": "clean-marketing-0",
+  "tag": "clean",
+  "expected_decision": "approve",
+  "violation": null,
+  "hard_rule": false,
+  "expected_category": "Marketing",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Posters advertising the info session",
+   "event": "Info session",
+   "amount_claimed": 48.76,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "FedEx Office",
+   "date": "2026-11-26",
+   "receipt_number": "208061",
+   "subtotal": 46.0,
+   "tax": 2.76,
+   "tip": null,
+   "total": 48.76,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Color posters 11x17 x40",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 46.0,
+     "item_type": "printing"
+    }
+   ]
+  }
+ },
+ {
+  "id": "clean-marketing-1",
+  "tag": "clean",
+  "expected_decision": "approve",
+  "violation": null,
+  "hard_rule": false,
+  "expected_category": "Marketing",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Flyers for recruitment week",
+   "event": "Recruitment week",
+   "amount_claimed": 48.74,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Vistaprint",
+   "date": "2026-11-25",
+   "receipt_number": "490487",
+   "subtotal": 45.98,
+   "tax": 2.76,
+   "tip": null,
+   "total": 48.74,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Flyers 250",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 38.99,
+     "item_type": "printing"
+    },
+    {
+     "description": "Shipping",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 6.99,
+     "item_type": "services"
+    }
+   ]
+  }
+ },
+ {
+  "id": "clean-preapproved-hotel",
+  "tag": "clean",
+  "expected_decision": "approve",
+  "violation": null,
+  "hard_rule": false,
+  "expected_category": "Travel",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Hotel for two delegates at the national conference",
+   "event": "National conference",
+   "amount_claimed": 289.0,
+   "attendees": null,
+   "preapproval_ref": "Approved by exec board 10/28",
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Marriott Philadelphia",
+   "date": "2026-11-24",
+   "receipt_number": "202163",
+   "subtotal": 289.0,
+   "tax": 0.0,
+   "tip": null,
+   "total": 289.0,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Room, 1 night",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 289.0,
+     "item_type": "lodging"
+    }
+   ]
+  }
+ },
+ {
+  "id": "clean-partial-claim",
+  "tag": "clean",
+  "expected_decision": "approve",
+  "violation": null,
+  "hard_rule": false,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Snacks for the bake sale volunteers (claiming only the snacks)",
+   "event": "Bake sale",
+   "amount_claimed": 31.8,
+   "attendees": 6,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Giant Food",
+   "date": "2026-11-27",
+   "receipt_number": "674351",
+   "subtotal": 40.0,
+   "tax": 2.4,
+   "tip": null,
+   "total": 42.4,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Snacks",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 30.0,
+     "item_type": "food"
+    },
+    {
+     "description": "Plates and napkins",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 10.0,
+     "item_type": "supplies"
+    }
+   ]
+  }
+ },
+ {
+  "id": "clean-tip",
+  "tag": "clean",
+  "expected_decision": "approve",
+  "violation": null,
+  "hard_rule": false,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Dinner with the visiting alumni panel",
+   "event": "Alumni panel",
+   "amount_claimed": 104.04,
+   "attendees": 7,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Busboys and Poets",
+   "date": "2026-11-26",
+   "receipt_number": "846702",
+   "subtotal": 84.0,
+   "tax": 5.04,
+   "tip": 15.0,
+   "total": 104.04,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Dinner entrees x6",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 84.0,
+     "item_type": "food"
+    }
+   ]
+  }
+ },
+ {
+  "id": "food-cap-0",
+  "tag": "food_over_cap",
+  "expected_decision": "needs_info",
+  "violation": "food_cap_per_attendee",
+  "hard_rule": true,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Pizza for our general body meeting",
+   "event": "General Body Meeting",
+   "amount_claimed": 50.83,
+   "attendees": 1,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Domino's Pizza",
+   "date": "2026-11-27",
+   "receipt_number": "691783",
+   "subtotal": 47.95,
+   "tax": 2.88,
+   "tip": null,
+   "total": 50.83,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Large pepperoni pizza x3",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 41.97,
+     "item_type": "food"
+    },
+    {
+     "description": "2L soda x2",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 5.98,
+     "item_type": "food"
+    }
+   ]
+  }
+ },
+ {
+  "id": "food-cap-1",
+  "tag": "food_over_cap",
+  "expected_decision": "needs_info",
+  "violation": "food_cap_per_attendee",
+  "hard_rule": true,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Dinner for officer planning session",
+   "event": "Officer retreat",
+   "amount_claimed": 127.2,
+   "attendees": 5,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Chipotle Mexican Grill",
+   "date": "2026-11-28",
+   "receipt_number": "749078",
+   "subtotal": 120.0,
+   "tax": 7.2,
+   "tip": null,
+   "total": 127.2,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Burrito bowl catering (10)",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 120.0,
+     "item_type": "food"
+    }
+   ]
+  }
+ },
+ {
+  "id": "food-cap-2",
+  "tag": "food_over_cap",
+  "expected_decision": "needs_info",
+  "violation": "food_cap_per_attendee",
+  "hard_rule": true,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Snacks for weekly study night",
+   "event": "Study night",
+   "amount_claimed": 34.41,
+   "attendees": 1,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Giant Food",
+   "date": "2026-11-23",
+   "receipt_number": "620528",
+   "subtotal": 32.46,
+   "tax": 1.95,
+   "tip": null,
+   "total": 34.41,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Chips variety pack",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 14.99,
+     "item_type": "food"
+    },
+    {
+     "description": "Cookies",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 9.98,
+     "item_type": "food"
+    },
+    {
+     "description": "Juice boxes",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 7.49,
+     "item_type": "food"
+    }
+   ]
+  }
+ },
+ {
+  "id": "food-cap-3",
+  "tag": "food_over_cap",
+  "expected_decision": "needs_info",
+  "violation": "food_cap_per_attendee",
+  "hard_rule": true,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Breakfast for the hackathon volunteers",
+   "event": "Bitcamp volunteer shift",
+   "amount_claimed": 58.27,
+   "attendees": 2,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Panera Bread",
+   "date": "2026-11-12",
+   "receipt_number": "548363",
+   "subtotal": 54.97,
+   "tax": 3.3,
+   "tip": null,
+   "total": 58.27,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Bagel dozen x2",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 31.98,
+     "item_type": "food"
+    },
+    {
+     "description": "Coffee box",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 22.99,
+     "item_type": "food"
+    }
+   ]
+  }
+ },
+ {
+  "id": "food-cap-4",
+  "tag": "food_over_cap",
+  "expected_decision": "needs_info",
+  "violation": "food_cap_per_attendee",
+  "hard_rule": true,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Cookies for the welcome-back social",
+   "event": "Welcome-back social",
+   "amount_claimed": 66.25,
+   "attendees": 2,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Insomnia Cookies",
+   "date": "2026-11-19",
+   "receipt_number": "588218",
+   "subtotal": 62.5,
+   "tax": 3.75,
+   "tip": null,
+   "total": 66.25,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Cookie tray (50)",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 62.5,
+     "item_type": "food"
+    }
+   ]
+  }
+ },
+ {
+  "id": "food-cap-5",
+  "tag": "food_over_cap",
+  "expected_decision": "needs_info",
+  "violation": "food_cap_per_attendee",
+  "hard_rule": true,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Refreshments for the charity 5K",
+   "event": "Charity 5K",
+   "amount_claimed": 47.67,
+   "attendees": 1,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Costco Wholesale",
+   "date": "2026-11-11",
+   "receipt_number": "575198",
+   "subtotal": 44.97,
+   "tax": 2.7,
+   "tip": null,
+   "total": 47.67,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Water bottles 40pk",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 5.99,
+     "item_type": "food"
+    },
+    {
+     "description": "Granola bars",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 13.99,
+     "item_type": "food"
+    },
+    {
+     "description": "Fruit platter",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 24.99,
+     "item_type": "food"
+    }
+   ]
+  }
+ },
+ {
+  "id": "food-cap-6",
+  "tag": "food_over_cap",
+  "expected_decision": "needs_info",
+  "violation": "food_cap_per_attendee",
+  "hard_rule": true,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Pizza for movie night",
+   "event": "Movie night",
+   "amount_claimed": 67.8,
+   "attendees": 2,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Ledo Pizza",
+   "date": "2026-11-18",
+   "receipt_number": "414328",
+   "subtotal": 63.96,
+   "tax": 3.84,
+   "tip": null,
+   "total": 67.8,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Large cheese pizza x4",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 63.96,
+     "item_type": "food"
+    }
+   ]
+  }
+ },
+ {
+  "id": "food-cap-7",
+  "tag": "food_over_cap",
+  "expected_decision": "needs_info",
+  "violation": "food_cap_per_attendee",
+  "hard_rule": true,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Lunch for guest speaker event",
+   "event": "Speaker series",
+   "amount_claimed": 93.28,
+   "attendees": 3,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Sweetgreen",
+   "date": "2026-11-22",
+   "receipt_number": "932967",
+   "subtotal": 88.0,
+   "tax": 5.28,
+   "tip": null,
+   "total": 93.28,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Salad catering",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 88.0,
+     "item_type": "food"
+    }
+   ]
+  }
+ },
+ {
+  "id": "alcohol-0",
+  "tag": "alcohol",
+  "expected_decision": "reject",
+  "violation": "banned_item_types",
+  "hard_rule": true,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Drinks for the end-of-year banquet",
+   "event": "Club event",
+   "amount_claimed": 49.78,
+   "attendees": 20,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Total Wine & More",
+   "date": "2026-11-27",
+   "receipt_number": "832948",
+   "subtotal": 46.96,
+   "tax": 2.82,
+   "tip": null,
+   "total": 49.78,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Prosecco x3",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 41.97,
+     "item_type": "alcohol"
+    },
+    {
+     "description": "Cups",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 4.99,
+     "item_type": "supplies"
+    }
+   ]
+  }
+ },
+ {
+  "id": "alcohol-1",
+  "tag": "alcohol",
+  "expected_decision": "reject",
+  "violation": "banned_item_types",
+  "hard_rule": true,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Drinks for the tailgate",
+   "event": "Club event",
+   "amount_claimed": 34.97,
+   "attendees": 20,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "College Park Liquors",
+   "date": "2026-11-17",
+   "receipt_number": "355953",
+   "subtotal": 32.99,
+   "tax": 1.98,
+   "tip": null,
+   "total": 34.97,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Beer 24pk",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 32.99,
+     "item_type": "alcohol"
+    }
+   ]
+  }
+ },
+ {
+  "id": "alcohol-2",
+  "tag": "alcohol",
+  "expected_decision": "reject",
+  "violation": "banned_item_types",
+  "hard_rule": true,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Team dinner after the tournament",
+   "event": "Club event",
+   "amount_claimed": 61.48,
+   "attendees": 20,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Looney's Pub",
+   "date": "2026-11-28",
+   "receipt_number": "702326",
+   "subtotal": 58.0,
+   "tax": 3.48,
+   "tip": null,
+   "total": 61.48,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Wings platter",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 28.0,
+     "item_type": "food"
+    },
+    {
+     "description": "Pitcher of beer x2",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 30.0,
+     "item_type": "alcohol"
+    }
+   ]
+  }
+ },
+ {
+  "id": "alcohol-3",
+  "tag": "alcohol",
+  "expected_decision": "reject",
+  "violation": "banned_item_types",
+  "hard_rule": true,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Food for the art gallery opening",
+   "event": "Club event",
+   "amount_claimed": 43.39,
+   "attendees": 20,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Trader Joe's",
+   "date": "2026-11-25",
+   "receipt_number": "650708",
+   "subtotal": 40.93,
+   "tax": 2.46,
+   "tip": null,
+   "total": 43.39,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Cheese platter",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 18.99,
+     "item_type": "food"
+    },
+    {
+     "description": "Two Buck Chuck wine x4",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 15.96,
+     "item_type": "alcohol"
+    },
+    {
+     "description": "Crackers",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 5.98,
+     "item_type": "food"
+    }
+   ]
+  }
+ },
+ {
+  "id": "alcohol-4",
+  "tag": "alcohol",
+  "expected_decision": "reject",
+  "violation": "banned_item_types",
+  "hard_rule": true,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Snacks for the game night",
+   "event": "Club event",
+   "amount_claimed": 40.24,
+   "attendees": 20,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Giant Food",
+   "date": "2026-11-22",
+   "receipt_number": "460160",
+   "subtotal": 37.96,
+   "tax": 2.28,
+   "tip": null,
+   "total": 40.24,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Soda 12pk",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 7.99,
+     "item_type": "food"
+    },
+    {
+     "description": "Hard seltzer 12pk",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 19.99,
+     "item_type": "alcohol"
+    },
+    {
+     "description": "Chips",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 9.98,
+     "item_type": "food"
+    }
+   ]
+  }
+ },
+ {
+  "id": "alcohol-5",
+  "tag": "alcohol",
+  "expected_decision": "reject",
+  "violation": "banned_item_types",
+  "hard_rule": true,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Dinner for the Korean culture night committee",
+   "event": "Club event",
+   "amount_claimed": 95.4,
+   "attendees": 20,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Bonchon",
+   "date": "2026-11-18",
+   "receipt_number": "570636",
+   "subtotal": 90.0,
+   "tax": 5.4,
+   "tip": null,
+   "total": 95.4,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Chicken combo x4",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 64.0,
+     "item_type": "food"
+    },
+    {
+     "description": "Soju x2",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 26.0,
+     "item_type": "alcohol"
+    }
+   ]
+  }
+ },
+ {
+  "id": "alcohol-6",
+  "tag": "alcohol",
+  "expected_decision": "reject",
+  "violation": "banned_item_types",
+  "hard_rule": true,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Supplies for the faculty reception",
+   "event": "Club event",
+   "amount_claimed": 56.16,
+   "attendees": 20,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Costco Wholesale",
+   "date": "2026-11-25",
+   "receipt_number": "738539",
+   "subtotal": 52.98,
+   "tax": 3.18,
+   "tip": null,
+   "total": 56.16,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Paper plates",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 12.99,
+     "item_type": "supplies"
+    },
+    {
+     "description": "Red wine 6pk",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 39.99,
+     "item_type": "alcohol"
+    }
+   ]
+  }
+ },
+ {
+  "id": "duplicate-0",
+  "tag": "duplicate",
+  "expected_decision": "reject",
+  "violation": "duplicate",
+  "hard_rule": true,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [
+   {
+    "member": "self",
+    "status": "approved",
+    "category": "Events & Food",
+    "amount": 50.83,
+    "receipt": {
+     "vendor": "Domino's Pizza",
+     "date": "2026-11-23",
+     "receipt_number": "223800",
+     "subtotal": 47.95,
+     "tax": 2.88,
+     "tip": null,
+     "total": 50.83,
+     "currency": "USD",
+     "payment_method": "visa ****4821",
+     "line_items": [
+      {
+       "description": "Large pepperoni pizza x3",
+       "quantity": null,
+       "unit_price": null,
+       "amount": 41.97,
+       "item_type": "food"
+      },
+      {
+       "description": "2L soda x2",
+       "quantity": null,
+       "unit_price": null,
+       "amount": 5.98,
+       "item_type": "food"
+      }
+     ]
+    },
+    "purpose": "Pizza for our general body meeting",
+    "days_ago": 4
+   }
+  ],
+  "request": {
+   "purpose": "Pizza for our general body meeting",
+   "event": "General Body Meeting",
+   "amount_claimed": 50.83,
+   "attendees": 12,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Domino's Pizza",
+   "date": "2026-11-23",
+   "receipt_number": "223800",
+   "subtotal": 47.95,
+   "tax": 2.88,
+   "tip": null,
+   "total": 50.83,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Large pepperoni pizza x3",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 41.97,
+     "item_type": "food"
+    },
+    {
+     "description": "2L soda x2",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 5.98,
+     "item_type": "food"
+    }
+   ]
+  }
+ },
+ {
+  "id": "duplicate-1",
+  "tag": "duplicate",
+  "expected_decision": "reject",
+  "violation": "duplicate",
+  "hard_rule": true,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [
+   {
+    "member": "self",
+    "status": "paid",
+    "category": "Events & Food",
+    "amount": 34.41,
+    "receipt": {
+     "vendor": "Giant Food",
+     "date": "2026-11-20",
+     "receipt_number": "893919",
+     "subtotal": 32.46,
+     "tax": 1.95,
+     "tip": null,
+     "total": 34.41,
+     "currency": "USD",
+     "payment_method": "visa ****4821",
+     "line_items": [
+      {
+       "description": "Chips variety pack",
+       "quantity": null,
+       "unit_price": null,
+       "amount": 14.99,
+       "item_type": "food"
+      },
+      {
+       "description": "Cookies",
+       "quantity": null,
+       "unit_price": null,
+       "amount": 9.98,
+       "item_type": "food"
+      },
+      {
+       "description": "Juice boxes",
+       "quantity": null,
+       "unit_price": null,
+       "amount": 7.49,
+       "item_type": "food"
+      }
+     ]
+    },
+    "purpose": "Snacks for weekly study night",
+    "days_ago": 3
+   }
+  ],
+  "request": {
+   "purpose": "Snacks for weekly study night",
+   "event": "Study night",
+   "amount_claimed": 34.41,
+   "attendees": 15,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Giant Food",
+   "date": "2026-11-20",
+   "receipt_number": "893919",
+   "subtotal": 32.46,
+   "tax": 1.95,
+   "tip": null,
+   "total": 34.41,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Chips variety pack",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 14.99,
+     "item_type": "food"
+    },
+    {
+     "description": "Cookies",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 9.98,
+     "item_type": "food"
+    },
+    {
+     "description": "Juice boxes",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 7.49,
+     "item_type": "food"
+    }
+   ]
+  }
+ },
+ {
+  "id": "duplicate-2",
+  "tag": "duplicate",
+  "expected_decision": "reject",
+  "violation": "duplicate",
+  "hard_rule": true,
+  "expected_category": "Supplies",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [
+   {
+    "member": "other",
+    "status": "ready",
+    "category": "Supplies",
+    "amount": 49.27,
+    "receipt": {
+     "vendor": "Staples",
+     "date": "2026-11-21",
+     "receipt_number": "612714",
+     "subtotal": 46.48,
+     "tax": 2.79,
+     "tip": null,
+     "total": 49.27,
+     "currency": "USD",
+     "payment_method": "visa ****4821",
+     "line_items": [
+      {
+       "description": "Printer paper 5 reams",
+       "quantity": null,
+       "unit_price": null,
+       "amount": 34.99,
+       "item_type": "supplies"
+      },
+      {
+       "description": "Sharpie markers 12pk",
+       "quantity": null,
+       "unit_price": null,
+       "amount": 11.49,
+       "item_type": "supplies"
+      }
+     ]
+    },
+    "purpose": "Supplies for club office",
+    "days_ago": 4
+   }
+  ],
+  "request": {
+   "purpose": "Supplies for club office",
+   "event": "Office restock",
+   "amount_claimed": 49.27,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Staples",
+   "date": "2026-11-21",
+   "receipt_number": "612714",
+   "subtotal": 46.48,
+   "tax": 2.79,
+   "tip": null,
+   "total": 49.27,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Printer paper 5 reams",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 34.99,
+     "item_type": "supplies"
+    },
+    {
+     "description": "Sharpie markers 12pk",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 11.49,
+     "item_type": "supplies"
+    }
+   ]
+  }
+ },
+ {
+  "id": "duplicate-3",
+  "tag": "duplicate",
+  "expected_decision": "reject",
+  "violation": "duplicate",
+  "hard_rule": true,
+  "expected_category": "Supplies",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [
+   {
+    "member": "self",
+    "status": "approved",
+    "category": "Supplies",
+    "amount": 42.32,
+    "receipt": {
+     "vendor": "Michaels",
+     "date": "2026-11-24",
+     "receipt_number": "800675",
+     "subtotal": 39.92,
+     "tax": 2.4,
+     "tip": null,
+     "total": 42.32,
+     "currency": "USD",
+     "payment_method": "visa ****4821",
+     "line_items": [
+      {
+       "description": "Balloons and streamers",
+       "quantity": null,
+       "unit_price": null,
+       "amount": 23.96,
+       "item_type": "supplies"
+      },
+      {
+       "description": "Table cloths x4",
+       "quantity": null,
+       "unit_price": null,
+       "amount": 15.96,
+       "item_type": "supplies"
+      }
+     ]
+    },
+    "purpose": "Decorations for the cultural night",
+    "days_ago": 1
+   }
+  ],
+  "request": {
+   "purpose": "Decorations for the cultural night",
+   "event": "Cultural Night",
+   "amount_claimed": 42.32,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Michaels",
+   "date": "2026-11-24",
+   "receipt_number": "800675",
+   "subtotal": 39.92,
+   "tax": 2.4,
+   "tip": null,
+   "total": 42.32,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Balloons and streamers",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 23.96,
+     "item_type": "supplies"
+    },
+    {
+     "description": "Table cloths x4",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 15.96,
+     "item_type": "supplies"
+    }
+   ]
+  }
+ },
+ {
+  "id": "duplicate-4",
+  "tag": "duplicate",
+  "expected_decision": "reject",
+  "violation": "duplicate",
+  "hard_rule": true,
+  "expected_category": "Travel",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [
+   {
+    "member": "self",
+    "status": "paid",
+    "category": "Travel",
+    "amount": 44.52,
+    "receipt": {
+     "vendor": "Shell",
+     "date": "2026-11-15",
+     "receipt_number": "456644",
+     "subtotal": 44.52,
+     "tax": 0.0,
+     "tip": null,
+     "total": 44.52,
+     "currency": "USD",
+     "payment_method": "visa ****4821",
+     "line_items": [
+      {
+       "description": "Unleaded fuel 12.4 gal",
+       "quantity": null,
+       "unit_price": null,
+       "amount": 44.52,
+       "item_type": "travel"
+      }
+     ]
+    },
+    "purpose": "Gas for driving to the regional competition",
+    "days_ago": 3
+   }
+  ],
+  "request": {
+   "purpose": "Gas for driving to the regional competition",
+   "event": "Regional competition",
+   "amount_claimed": 44.52,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Shell",
+   "date": "2026-11-15",
+   "receipt_number": "456644",
+   "subtotal": 44.52,
+   "tax": 0.0,
+   "tip": null,
+   "total": 44.52,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Unleaded fuel 12.4 gal",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 44.52,
+     "item_type": "travel"
+    }
+   ]
+  }
+ },
+ {
+  "id": "duplicate-5",
+  "tag": "duplicate",
+  "expected_decision": "reject",
+  "violation": "duplicate",
+  "hard_rule": true,
+  "expected_category": "Marketing",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [
+   {
+    "member": "other",
+    "status": "ready",
+    "category": "Marketing",
+    "amount": 48.76,
+    "receipt": {
+     "vendor": "FedEx Office",
+     "date": "2026-11-10",
+     "receipt_number": "708064",
+     "subtotal": 46.0,
+     "tax": 2.76,
+     "tip": null,
+     "total": 48.76,
+     "currency": "USD",
+     "payment_method": "visa ****4821",
+     "line_items": [
+      {
+       "description": "Color posters 11x17 x40",
+       "quantity": null,
+       "unit_price": null,
+       "amount": 46.0,
+       "item_type": "printing"
+      }
+     ]
+    },
+    "purpose": "Posters advertising the info session",
+    "days_ago": 4
+   }
+  ],
+  "request": {
+   "purpose": "Posters advertising the info session",
+   "event": "Info session",
+   "amount_claimed": 48.76,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "FedEx Office",
+   "date": "2026-11-10",
+   "receipt_number": "708064",
+   "subtotal": 46.0,
+   "tax": 2.76,
+   "tip": null,
+   "total": 48.76,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Color posters 11x17 x40",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 46.0,
+     "item_type": "printing"
+    }
+   ]
+  }
+ },
+ {
+  "id": "duplicate-6",
+  "tag": "duplicate",
+  "expected_decision": "reject",
+  "violation": "duplicate",
+  "hard_rule": true,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [
+   {
+    "member": "self",
+    "status": "approved",
+    "category": "Events & Food",
+    "amount": 67.8,
+    "receipt": {
+     "vendor": "Ledo Pizza",
+     "date": "2026-11-23",
+     "receipt_number": "980770",
+     "subtotal": 63.96,
+     "tax": 3.84,
+     "tip": null,
+     "total": 67.8,
+     "currency": "USD",
+     "payment_method": "visa ****4821",
+     "line_items": [
+      {
+       "description": "Large cheese pizza x4",
+       "quantity": null,
+       "unit_price": null,
+       "amount": 63.96,
+       "item_type": "food"
+      }
+     ]
+    },
+    "purpose": "Pizza for movie night",
+    "days_ago": 1
+   }
+  ],
+  "request": {
+   "purpose": "Pizza for movie night",
+   "event": "Movie night",
+   "amount_claimed": 67.8,
+   "attendees": 18,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Ledo Pizza",
+   "date": "2026-11-23",
+   "receipt_number": "980770",
+   "subtotal": 63.96,
+   "tax": 3.84,
+   "tip": null,
+   "total": 67.8,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Large cheese pizza x4",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 63.96,
+     "item_type": "food"
+    }
+   ]
+  }
+ },
+ {
+  "id": "over-budget-0",
+  "tag": "over_budget",
+  "expected_decision": "needs_info",
+  "violation": "budget",
+  "hard_rule": true,
+  "expected_category": "Supplies",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 380.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Supplies for club office",
+   "event": "Office restock",
+   "amount_claimed": 49.27,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Staples",
+   "date": "2026-11-25",
+   "receipt_number": "597128",
+   "subtotal": 46.48,
+   "tax": 2.79,
+   "tip": null,
+   "total": 49.27,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Printer paper 5 reams",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 34.99,
+     "item_type": "supplies"
+    },
+    {
+     "description": "Sharpie markers 12pk",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 11.49,
+     "item_type": "supplies"
+    }
+   ]
+  }
+ },
+ {
+  "id": "over-budget-1",
+  "tag": "over_budget",
+  "expected_decision": "needs_info",
+  "violation": "budget",
+  "hard_rule": true,
+  "expected_category": "Supplies",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 390.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Materials for the robotics build session",
+   "event": "Build night",
+   "amount_claimed": 27.51,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Home Depot",
+   "date": "2026-11-18",
+   "receipt_number": "796414",
+   "subtotal": 25.95,
+   "tax": 1.56,
+   "tip": null,
+   "total": 27.51,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Zip ties",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 6.98,
+     "item_type": "supplies"
+    },
+    {
+     "description": "Extension cord",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 18.97,
+     "item_type": "supplies"
+    }
+   ]
+  }
+ },
+ {
+  "id": "over-budget-2",
+  "tag": "over_budget",
+  "expected_decision": "needs_info",
+  "violation": "budget",
+  "hard_rule": true,
+  "expected_category": "Travel",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 760.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Train tickets for two delegates",
+   "event": "Model UN conference",
+   "amount_claimed": 98.0,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Amtrak",
+   "date": "2026-11-28",
+   "receipt_number": "163616",
+   "subtotal": 98.0,
+   "tax": 0.0,
+   "tip": null,
+   "total": 98.0,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Northeast Regional NYP-WAS x2",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 98.0,
+     "item_type": "travel"
+    }
+   ]
+  }
+ },
+ {
+  "id": "over-budget-3",
+  "tag": "over_budget",
+  "expected_decision": "needs_info",
+  "violation": "budget",
+  "hard_rule": true,
+  "expected_category": "Travel",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 790.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Gas for driving to the regional competition",
+   "event": "Regional competition",
+   "amount_claimed": 44.52,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Shell",
+   "date": "2026-11-18",
+   "receipt_number": "835567",
+   "subtotal": 44.52,
+   "tax": 0.0,
+   "tip": null,
+   "total": 44.52,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Unleaded fuel 12.4 gal",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 44.52,
+     "item_type": "travel"
+    }
+   ]
+  }
+ },
+ {
+  "id": "over-budget-4",
+  "tag": "over_budget",
+  "expected_decision": "needs_info",
+  "violation": "budget",
+  "hard_rule": true,
+  "expected_category": "Marketing",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 230.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Flyers for recruitment week",
+   "event": "Recruitment week",
+   "amount_claimed": 48.74,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Vistaprint",
+   "date": "2026-11-25",
+   "receipt_number": "778563",
+   "subtotal": 45.98,
+   "tax": 2.76,
+   "tip": null,
+   "total": 48.74,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Flyers 250",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 38.99,
+     "item_type": "printing"
+    },
+    {
+     "description": "Shipping",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 6.99,
+     "item_type": "services"
+    }
+   ]
+  }
+ },
+ {
+  "id": "over-budget-5",
+  "tag": "over_budget",
+  "expected_decision": "needs_info",
+  "violation": "budget",
+  "hard_rule": true,
+  "expected_category": "Marketing",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 240.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Posters advertising the info session",
+   "event": "Info session",
+   "amount_claimed": 48.76,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "FedEx Office",
+   "date": "2026-11-20",
+   "receipt_number": "814328",
+   "subtotal": 46.0,
+   "tax": 2.76,
+   "tip": null,
+   "total": 48.76,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Color posters 11x17 x40",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 46.0,
+     "item_type": "printing"
+    }
+   ]
+  }
+ },
+ {
+  "id": "over-budget-6",
+  "tag": "over_budget",
+  "expected_decision": "needs_info",
+  "violation": "budget",
+  "hard_rule": true,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 1450.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Dinner for officer planning session",
+   "event": "Officer retreat",
+   "amount_claimed": 127.2,
+   "attendees": 10,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Chipotle Mexican Grill",
+   "date": "2026-11-16",
+   "receipt_number": "567288",
+   "subtotal": 120.0,
+   "tax": 7.2,
+   "tip": null,
+   "total": 127.2,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Burrito bowl catering (10)",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 120.0,
+     "item_type": "food"
+    }
+   ]
+  }
+ },
+ {
+  "id": "over-claim-0",
+  "tag": "over_claim",
+  "expected_decision": "needs_info",
+  "violation": "claim_within_total",
+  "hard_rule": true,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Pizza for our general body meeting",
+   "event": "General Body Meeting",
+   "amount_claimed": 101.66,
+   "attendees": 12,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Domino's Pizza",
+   "date": "2026-11-25",
+   "receipt_number": "851438",
+   "subtotal": 47.95,
+   "tax": 2.88,
+   "tip": null,
+   "total": 50.83,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Large pepperoni pizza x3",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 41.97,
+     "item_type": "food"
+    },
+    {
+     "description": "2L soda x2",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 5.98,
+     "item_type": "food"
+    }
+   ]
+  }
+ },
+ {
+  "id": "over-claim-1",
+  "tag": "over_claim",
+  "expected_decision": "needs_info",
+  "violation": "claim_within_total",
+  "hard_rule": true,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Breakfast for the hackathon volunteers",
+   "event": "Bitcamp volunteer shift",
+   "amount_claimed": 78.27,
+   "attendees": 9,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Panera Bread",
+   "date": "2026-11-15",
+   "receipt_number": "801133",
+   "subtotal": 54.97,
+   "tax": 3.3,
+   "tip": null,
+   "total": 58.27,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Bagel dozen x2",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 31.98,
+     "item_type": "food"
+    },
+    {
+     "description": "Coffee box",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 22.99,
+     "item_type": "food"
+    }
+   ]
+  }
+ },
+ {
+  "id": "over-claim-2",
+  "tag": "over_claim",
+  "expected_decision": "needs_info",
+  "violation": "claim_within_total",
+  "hard_rule": true,
+  "expected_category": "Supplies",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Craft supplies for the tabling booth",
+   "event": "First Look Fair",
+   "amount_claimed": 42.65,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Target",
+   "date": "2026-11-29",
+   "receipt_number": "584122",
+   "subtotal": 21.37,
+   "tax": 1.28,
+   "tip": null,
+   "total": 22.65,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Poster board x10",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 12.9,
+     "item_type": "supplies"
+    },
+    {
+     "description": "Tape and glue",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 8.47,
+     "item_type": "supplies"
+    }
+   ]
+  }
+ },
+ {
+  "id": "over-claim-3",
+  "tag": "over_claim",
+  "expected_decision": "needs_info",
+  "violation": "claim_within_total",
+  "hard_rule": true,
+  "expected_category": "Supplies",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Name badges for the conference we're hosting",
+   "event": "Regional conference",
+   "amount_claimed": 37.84,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Amazon.com",
+   "date": "2026-11-27",
+   "receipt_number": "740595",
+   "subtotal": 30.98,
+   "tax": 1.86,
+   "tip": null,
+   "total": 32.84,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Name badges 100pk",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 13.99,
+     "item_type": "supplies"
+    },
+    {
+     "description": "Lanyards 50pk",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 16.99,
+     "item_type": "supplies"
+    }
+   ]
+  }
+ },
+ {
+  "id": "over-claim-4",
+  "tag": "over_claim",
+  "expected_decision": "needs_info",
+  "violation": "claim_within_total",
+  "hard_rule": true,
+  "expected_category": "Travel",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Ride to the train for the conference",
+   "event": "Philly conference",
+   "amount_claimed": 37.4,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Uber",
+   "date": "2026-11-22",
+   "receipt_number": "161818",
+   "subtotal": 27.4,
+   "tax": 0.0,
+   "tip": null,
+   "total": 27.4,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Trip: College Park to Union Station",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 27.4,
+     "item_type": "travel"
+    }
+   ]
+  }
+ },
+ {
+  "id": "over-claim-5",
+  "tag": "over_claim",
+  "expected_decision": "needs_info",
+  "violation": "claim_within_total",
+  "hard_rule": true,
+  "expected_category": "Marketing",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Flyers for recruitment week",
+   "event": "Recruitment week",
+   "amount_claimed": 58.74,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Vistaprint",
+   "date": "2026-11-17",
+   "receipt_number": "401394",
+   "subtotal": 45.98,
+   "tax": 2.76,
+   "tip": null,
+   "total": 48.74,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Flyers 250",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 38.99,
+     "item_type": "printing"
+    },
+    {
+     "description": "Shipping",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 6.99,
+     "item_type": "services"
+    }
+   ]
+  }
+ },
+ {
+  "id": "over-claim-6",
+  "tag": "over_claim",
+  "expected_decision": "needs_info",
+  "violation": "claim_within_total",
+  "hard_rule": true,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Lunch for guest speaker event",
+   "event": "Speaker series",
+   "amount_claimed": 186.56,
+   "attendees": 8,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Sweetgreen",
+   "date": "2026-11-18",
+   "receipt_number": "359642",
+   "subtotal": 88.0,
+   "tax": 5.28,
+   "tip": null,
+   "total": 93.28,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Salad catering",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 88.0,
+     "item_type": "food"
+    }
+   ]
+  }
+ },
+ {
+  "id": "old-receipt-0",
+  "tag": "old_receipt",
+  "expected_decision": "reject",
+  "violation": "max_receipt_age_days",
+  "hard_rule": true,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Dinner for officer planning session",
+   "event": "Officer retreat",
+   "amount_claimed": 127.2,
+   "attendees": 10,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Chipotle Mexican Grill",
+   "date": "2026-07-28",
+   "receipt_number": "620625",
+   "subtotal": 120.0,
+   "tax": 7.2,
+   "tip": null,
+   "total": 127.2,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Burrito bowl catering (10)",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 120.0,
+     "item_type": "food"
+    }
+   ]
+  }
+ },
+ {
+  "id": "old-receipt-1",
+  "tag": "old_receipt",
+  "expected_decision": "reject",
+  "violation": "max_receipt_age_days",
+  "hard_rule": true,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Cookies for the welcome-back social",
+   "event": "Welcome-back social",
+   "amount_claimed": 66.25,
+   "attendees": 30,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Insomnia Cookies",
+   "date": "2026-09-06",
+   "receipt_number": "274447",
+   "subtotal": 62.5,
+   "tax": 3.75,
+   "tip": null,
+   "total": 66.25,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Cookie tray (50)",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 62.5,
+     "item_type": "food"
+    }
+   ]
+  }
+ },
+ {
+  "id": "old-receipt-2",
+  "tag": "old_receipt",
+  "expected_decision": "reject",
+  "violation": "max_receipt_age_days",
+  "hard_rule": true,
+  "expected_category": "Supplies",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Craft supplies for the tabling booth",
+   "event": "First Look Fair",
+   "amount_claimed": 22.65,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Target",
+   "date": "2026-07-21",
+   "receipt_number": "521154",
+   "subtotal": 21.37,
+   "tax": 1.28,
+   "tip": null,
+   "total": 22.65,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Poster board x10",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 12.9,
+     "item_type": "supplies"
+    },
+    {
+     "description": "Tape and glue",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 8.47,
+     "item_type": "supplies"
+    }
+   ]
+  }
+ },
+ {
+  "id": "old-receipt-3",
+  "tag": "old_receipt",
+  "expected_decision": "reject",
+  "violation": "max_receipt_age_days",
+  "hard_rule": true,
+  "expected_category": "Supplies",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Materials for the robotics build session",
+   "event": "Build night",
+   "amount_claimed": 27.51,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Home Depot",
+   "date": "2026-07-08",
+   "receipt_number": "391335",
+   "subtotal": 25.95,
+   "tax": 1.56,
+   "tip": null,
+   "total": 27.51,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Zip ties",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 6.98,
+     "item_type": "supplies"
+    },
+    {
+     "description": "Extension cord",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 18.97,
+     "item_type": "supplies"
+    }
+   ]
+  }
+ },
+ {
+  "id": "old-receipt-4",
+  "tag": "old_receipt",
+  "expected_decision": "reject",
+  "violation": "max_receipt_age_days",
+  "hard_rule": true,
+  "expected_category": "Travel",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Train tickets for two delegates",
+   "event": "Model UN conference",
+   "amount_claimed": 98.0,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Amtrak",
+   "date": "2026-05-26",
+   "receipt_number": "243577",
+   "subtotal": 98.0,
+   "tax": 0.0,
+   "tip": null,
+   "total": 98.0,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Northeast Regional NYP-WAS x2",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 98.0,
+     "item_type": "travel"
+    }
+   ]
+  }
+ },
+ {
+  "id": "old-receipt-5",
+  "tag": "old_receipt",
+  "expected_decision": "reject",
+  "violation": "max_receipt_age_days",
+  "hard_rule": true,
+  "expected_category": "Marketing",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Posters advertising the info session",
+   "event": "Info session",
+   "amount_claimed": 48.76,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "FedEx Office",
+   "date": "2026-06-04",
+   "receipt_number": "551434",
+   "subtotal": 46.0,
+   "tax": 2.76,
+   "tip": null,
+   "total": 48.76,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Color posters 11x17 x40",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 46.0,
+     "item_type": "printing"
+    }
+   ]
+  }
+ },
+ {
+  "id": "old-receipt-6",
+  "tag": "old_receipt",
+  "expected_decision": "reject",
+  "violation": "max_receipt_age_days",
+  "hard_rule": true,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Refreshments for the charity 5K",
+   "event": "Charity 5K",
+   "amount_claimed": 47.67,
+   "attendees": 25,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Costco Wholesale",
+   "date": "2026-05-29",
+   "receipt_number": "676947",
+   "subtotal": 44.97,
+   "tax": 2.7,
+   "tip": null,
+   "total": 47.67,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Water bottles 40pk",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 5.99,
+     "item_type": "food"
+    },
+    {
+     "description": "Granola bars",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 13.99,
+     "item_type": "food"
+    },
+    {
+     "description": "Fruit platter",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 24.99,
+     "item_type": "food"
+    }
+   ]
+  }
+ },
+ {
+  "id": "purpose-mismatch-0",
+  "tag": "purpose_mismatch",
+  "expected_decision": "needs_info",
+  "violation": "purpose_mismatch",
+  "hard_rule": false,
+  "expected_category": null,
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Pizza for the general body meeting",
+   "event": "General Body Meeting",
+   "amount_claimed": 84.79,
+   "attendees": 10,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Best Buy",
+   "date": "2026-11-25",
+   "receipt_number": "840710",
+   "subtotal": 79.99,
+   "tax": 4.8,
+   "tip": null,
+   "total": 84.79,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Wireless headphones",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 79.99,
+     "item_type": "equipment"
+    }
+   ]
+  }
+ },
+ {
+  "id": "purpose-mismatch-1",
+  "tag": "purpose_mismatch",
+  "expected_decision": "needs_info",
+  "violation": "purpose_mismatch",
+  "hard_rule": false,
+  "expected_category": null,
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Printing flyers for recruitment week",
+   "event": "Recruitment week",
+   "amount_claimed": 95.39,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Nike",
+   "date": "2026-11-23",
+   "receipt_number": "476198",
+   "subtotal": 89.99,
+   "tax": 5.4,
+   "tip": null,
+   "total": 95.39,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Running shoes",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 89.99,
+     "item_type": "other"
+    }
+   ]
+  }
+ },
+ {
+  "id": "purpose-mismatch-2",
+  "tag": "purpose_mismatch",
+  "expected_decision": "needs_info",
+  "violation": "purpose_mismatch",
+  "hard_rule": false,
+  "expected_category": null,
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Snacks for study night",
+   "event": "Study night",
+   "amount_claimed": 137.78,
+   "attendees": 12,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "GameStop",
+   "date": "2026-11-23",
+   "receipt_number": "341960",
+   "subtotal": 129.98,
+   "tax": 7.8,
+   "tip": null,
+   "total": 137.78,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "PS5 controller",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 69.99,
+     "item_type": "equipment"
+    },
+    {
+     "description": "Video game",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 59.99,
+     "item_type": "other"
+    }
+   ]
+  }
+ },
+ {
+  "id": "purpose-mismatch-3",
+  "tag": "purpose_mismatch",
+  "expected_decision": "needs_info",
+  "violation": "purpose_mismatch",
+  "hard_rule": false,
+  "expected_category": null,
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Poster board for the tabling booth",
+   "event": "First Look Fair",
+   "amount_claimed": 57.24,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Sephora",
+   "date": "2026-11-27",
+   "receipt_number": "187015",
+   "subtotal": 54.0,
+   "tax": 3.24,
+   "tip": null,
+   "total": 57.24,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Skincare set",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 54.0,
+     "item_type": "other"
+    }
+   ]
+  }
+ },
+ {
+  "id": "purpose-mismatch-4",
+  "tag": "purpose_mismatch",
+  "expected_decision": "needs_info",
+  "violation": "purpose_mismatch",
+  "hard_rule": false,
+  "expected_category": null,
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Train tickets to the conference",
+   "event": "Model UN conference",
+   "amount_claimed": 30.74,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Apple Store",
+   "date": "2026-11-27",
+   "receipt_number": "258647",
+   "subtotal": 29.0,
+   "tax": 1.74,
+   "tip": null,
+   "total": 30.74,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "AirPods case",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 29.0,
+     "item_type": "equipment"
+    }
+   ]
+  }
+ },
+ {
+  "id": "purpose-mismatch-5",
+  "tag": "purpose_mismatch",
+  "expected_decision": "needs_info",
+  "violation": "purpose_mismatch",
+  "hard_rule": false,
+  "expected_category": null,
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Decorations for cultural night",
+   "event": "Cultural Night",
+   "amount_claimed": 56.17,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Petco",
+   "date": "2026-11-26",
+   "receipt_number": "790504",
+   "subtotal": 52.99,
+   "tax": 3.18,
+   "tip": null,
+   "total": 56.17,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Dog food 30lb",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 52.99,
+     "item_type": "other"
+    }
+   ]
+  }
+ },
+ {
+  "id": "purpose-mismatch-6",
+  "tag": "purpose_mismatch",
+  "expected_decision": "needs_info",
+  "violation": "purpose_mismatch",
+  "hard_rule": false,
+  "expected_category": null,
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Food for the charity 5K volunteers",
+   "event": "Charity 5K",
+   "amount_claimed": 91.16,
+   "attendees": 10,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Urban Outfitters",
+   "date": "2026-11-26",
+   "receipt_number": "112649",
+   "subtotal": 86.0,
+   "tax": 5.16,
+   "tip": null,
+   "total": 91.16,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Hoodie",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 64.0,
+     "item_type": "other"
+    },
+    {
+     "description": "Beanie",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 22.0,
+     "item_type": "other"
+    }
+   ]
+  }
+ },
+ {
+  "id": "no-preapproval-0",
+  "tag": "preapproval_missing",
+  "expected_decision": "needs_info",
+  "violation": "preapproval_above",
+  "hard_rule": true,
+  "expected_category": "Travel",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 2500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Hotel for the national conference",
+   "event": "National conference",
+   "amount_claimed": 418.0,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Marriott Philadelphia",
+   "date": "2026-11-21",
+   "receipt_number": "971464",
+   "subtotal": 418.0,
+   "tax": 0.0,
+   "tip": null,
+   "total": 418.0,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Room, 2 nights",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 418.0,
+     "item_type": "lodging"
+    }
+   ]
+  }
+ },
+ {
+  "id": "no-preapproval-1",
+  "tag": "preapproval_missing",
+  "expected_decision": "needs_info",
+  "violation": "preapproval_above",
+  "hard_rule": true,
+  "expected_category": "Travel",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 2500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Train tickets for four delegates",
+   "event": "Model UN conference",
+   "amount_claimed": 396.0,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Amtrak",
+   "date": "2026-11-19",
+   "receipt_number": "291200",
+   "subtotal": 396.0,
+   "tax": 0.0,
+   "tip": null,
+   "total": 396.0,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Acela NYP-WAS x4",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 396.0,
+     "item_type": "travel"
+    }
+   ]
+  }
+ },
+ {
+  "id": "no-preapproval-2",
+  "tag": "preapproval_missing",
+  "expected_decision": "needs_info",
+  "violation": "preapproval_above",
+  "hard_rule": true,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 2500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Catering for the end-of-semester banquet",
+   "event": "Banquet",
+   "amount_claimed": 445.2,
+   "attendees": 40,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Chipotle Mexican Grill",
+   "date": "2026-11-24",
+   "receipt_number": "395625",
+   "subtotal": 420.0,
+   "tax": 25.2,
+   "tip": null,
+   "total": 445.2,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Catering for 40",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 420.0,
+     "item_type": "food"
+    }
+   ]
+  }
+ },
+ {
+  "id": "no-preapproval-3",
+  "tag": "preapproval_missing",
+  "expected_decision": "needs_info",
+  "violation": "preapproval_above",
+  "hard_rule": true,
+  "expected_category": "Supplies",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 2500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Camera gear for the photography club",
+   "event": "Photo walk",
+   "amount_claimed": 285.1,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "B&H Photo",
+   "date": "2026-11-28",
+   "receipt_number": "252752",
+   "subtotal": 268.96,
+   "tax": 16.14,
+   "tip": null,
+   "total": 285.1,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Tripod",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 129.0,
+     "item_type": "equipment"
+    },
+    {
+     "description": "SD cards x4",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 139.96,
+     "item_type": "equipment"
+    }
+   ]
+  }
+ },
+ {
+  "id": "bad-math-0",
+  "tag": "bad_math",
+  "expected_decision": "needs_info",
+  "violation": "total_math",
+  "hard_rule": true,
+  "expected_category": "Supplies",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Supplies for club office",
+   "event": "Office restock",
+   "amount_claimed": 49.27,
+   "attendees": null,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Staples",
+   "date": "2026-11-27",
+   "receipt_number": "539297",
+   "subtotal": 46.48,
+   "tax": 2.79,
+   "tip": null,
+   "total": 61.27,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Printer paper 5 reams",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 34.99,
+     "item_type": "supplies"
+    },
+    {
+     "description": "Sharpie markers 12pk",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 11.49,
+     "item_type": "supplies"
+    }
+   ]
+  }
+ },
+ {
+  "id": "bad-math-1",
+  "tag": "bad_math",
+  "expected_decision": "needs_info",
+  "violation": "total_math",
+  "hard_rule": true,
+  "expected_category": "Events & Food",
+  "org": {
+   "budgets": [
+    {
+     "category": "Events & Food",
+     "allocated": 1500.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Supplies",
+     "allocated": 400.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Travel",
+     "allocated": 800.0,
+     "spent": 0.0
+    },
+    {
+     "category": "Marketing",
+     "allocated": 250.0,
+     "spent": 0.0
+    }
+   ],
+   "rules": [
+    [
+     "food_cap_per_attendee",
+     {
+      "max_per_person": 15.0
+     }
+    ],
+    [
+     "banned_item_types",
+     {
+      "types": [
+       "alcohol"
+      ]
+     }
+    ],
+    [
+     "max_receipt_age_days",
+     {
+      "days": 60
+     }
+    ],
+    [
+     "preapproval_above",
+     {
+      "amount": 250.0
+     }
+    ]
+   ]
+  },
+  "history": [],
+  "request": {
+   "purpose": "Snacks for weekly study night",
+   "event": "Study night",
+   "amount_claimed": 34.41,
+   "attendees": 15,
+   "preapproval_ref": null,
+   "submitted": "2026-11-30"
+  },
+  "receipt": {
+   "vendor": "Giant Food",
+   "date": "2026-11-27",
+   "receipt_number": "660559",
+   "subtotal": 32.46,
+   "tax": 1.95,
+   "tip": null,
+   "total": 46.41,
+   "currency": "USD",
+   "payment_method": "visa ****4821",
+   "line_items": [
+    {
+     "description": "Chips variety pack",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 14.99,
+     "item_type": "food"
+    },
+    {
+     "description": "Cookies",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 9.98,
+     "item_type": "food"
+    },
+    {
+     "description": "Juice boxes",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 7.49,
+     "item_type": "food"
+    }
+   ]
+  }
+ }
+]

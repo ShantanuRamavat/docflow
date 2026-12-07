@@ -1,0 +1,19 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "prompt_version": "extraction_v1",
+ "ran_at": "2026-12-07T00:47:37",
+ "summary": {
+  "n": 20,
+  "field_accuracy": 0.9167,
+  "per_field": {
+   "subtotal": 0.9167,
+   "tax": 0.8333,
+   "total": 0.9444
+  },
+  "line_item_f1": 0.8881,
+  "docs_fully_correct": 0.75,
+  "invalid_outputs": 0,
+  "avg_cost_usd": 0.001146,
+  "p50_latency_ms": 1743
+ }
+}

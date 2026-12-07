@@ -1,0 +1,111 @@
+name: Deploy API
+
+# On merge to main: build the Lambda image, push it to ECR, run database migrations, then create or update
+# the Lambda function and its public Function URL. The web app deploys itself through Vercel's Git integration.
+# One-time AWS setup: deploy/aws-setup.sh. Settings live in GitHub secrets and become Lambda environment
+# variables (encrypted at rest, and free, unlike Secrets Manager).
+on:
+  push:
+    branches: [main]
+    paths: ["backend/**", ".github/workflows/deploy.yml"]
+  workflow_dispatch:
+
+permissions:
+  id-token: write   # GitHub OIDC -> AWS role, no long-lived keys
+  contents: read
+
+concurrency: deploy-api
+
+env:
+  FUNCTION: docflow-api
+  AWS_REGION: ${{ vars.AWS_REGION || 'us-east-1' }}
+
+jobs:
+  deploy:
+    # Skipped until the AWS setup has been done and its values are in the repo settings.
+    if: vars.LAMBDA_EXEC_ROLE_ARN != ''
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ secrets.AWS_DEPLOY_ROLE_ARN }}
+          aws-region: ${{ env.AWS_REGION }}
+      - id: ecr
+        uses: aws-actions/amazon-ecr-login@v2
+      - uses: docker/setup-buildx-action@v3
+
+      - name: Build and push image
+        id: image
+        run: |
+          IMAGE="${{ steps.ecr.outputs.registry }}/$FUNCTION:${GITHUB_SHA::12}"
+          # Lambda needs a single-platform image without attestation manifests.
+          docker buildx build --platform linux/amd64 --provenance=false --push \
+            -f backend/Dockerfile.lambda -t "$IMAGE" backend
+          echo "uri=$IMAGE" >> "$GITHUB_OUTPUT"
+
+      - name: Run database migrations
+        working-directory: backend
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: |
+          pipx install uv
+          uv sync --frozen --no-dev
+          uv run alembic upgrade head
+
+      - name: Create or update the function
+        env:
+          IMAGE: ${{ steps.image.outputs.uri }}
+          EXEC_ROLE: ${{ vars.LAMBDA_EXEC_ROLE_ARN }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          API_JWT_SECRET: ${{ secrets.API_JWT_SECRET }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          LANGFUSE_PUBLIC_KEY: ${{ secrets.LANGFUSE_PUBLIC_KEY }}
+          LANGFUSE_SECRET_KEY: ${{ secrets.LANGFUSE_SECRET_KEY }}
+          S3_BUCKET: ${{ vars.S3_BUCKET }}
+          CORS_ORIGINS: ${{ vars.CORS_ORIGINS }}
+          EXTRACTION_MODEL: ${{ vars.EXTRACTION_MODEL || 'gemini:gemini-3.5-flash-lite' }}
+          AGENT_MODEL: ${{ vars.AGENT_MODEL || 'gemini:gemini-3.5-flash-lite' }}
+        run: |
+          jq -n '{Variables: {
+            DATABASE_URL: env.DATABASE_URL, API_JWT_SECRET: env.API_JWT_SECRET, GEMINI_API_KEY: env.GEMINI_API_KEY,
+            OPENAI_API_KEY: env.OPENAI_API_KEY, LANGFUSE_PUBLIC_KEY: env.LANGFUSE_PUBLIC_KEY,
+            LANGFUSE_SECRET_KEY: env.LANGFUSE_SECRET_KEY, LANGFUSE_HOST: "https://us.cloud.langfuse.com",
+            S3_BUCKET: env.S3_BUCKET, CORS_ORIGINS: env.CORS_ORIGINS, EXTRACTION_MODEL: env.EXTRACTION_MODEL,
+            AGENT_MODEL: env.AGENT_MODEL, PROCESS_MODE: "lambda", STORAGE_BACKEND: "s3", ENV: "prod"}}' > env.json
+
+          if ! aws lambda get-function --function-name "$FUNCTION" >/dev/null 2>&1; then
+            aws lambda create-function --function-name "$FUNCTION" --package-type Image \
+              --code ImageUri="$IMAGE" --role "$EXEC_ROLE" --architectures x86_64 \
+              --memory-size 1024 --timeout 300 --environment file://env.json >/dev/null
+            aws lambda wait function-active-v2 --function-name "$FUNCTION"
+            # Async processing must not retry on its own: the pipeline already routes failures to the treasurer.
+            aws lambda put-function-event-invoke-config --function-name "$FUNCTION" --maximum-retry-attempts 0 >/dev/null
+          else
+            aws lambda update-function-configuration --function-name "$FUNCTION" \
+              --environment file://env.json --memory-size 1024 --timeout 300 >/dev/null
+            aws lambda wait function-updated-v2 --function-name "$FUNCTION"
+            aws lambda update-function-code --function-name "$FUNCTION" --image-uri "$IMAGE" >/dev/null
+          fi
+          aws lambda wait function-updated-v2 --function-name "$FUNCTION"
+          rm env.json
+
+      - name: Public Function URL
+        id: url
+        run: |
+          if ! aws lambda get-function-url-config --function-name "$FUNCTION" >/dev/null 2>&1; then
+            aws lambda create-function-url-config --function-name "$FUNCTION" --auth-type NONE >/dev/null
+            # Since Oct 2025 a public URL needs both statements. The API itself requires a signed JWT.
+            aws lambda add-permission --function-name "$FUNCTION" --statement-id url-invoke-url \
+              --action lambda:InvokeFunctionUrl --principal "*" --function-url-auth-type NONE >/dev/null
+            aws lambda add-permission --function-name "$FUNCTION" --statement-id url-invoke-function \
+              --action lambda:InvokeFunction --principal "*" --invoked-via-function-url >/dev/null
+          fi
+          URL=$(aws lambda get-function-url-config --function-name "$FUNCTION" --query FunctionUrl --output text)
+          echo "url=${URL%/}" >> "$GITHUB_OUTPUT"
+          echo "API URL (set as API_URL in Vercel): ${URL%/}" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Smoke test
+        run: |
+          for i in 1 2 3; do curl -fsS "${{ steps.url.outputs.url }}/health" && exit 0; sleep 5; done; exit 1

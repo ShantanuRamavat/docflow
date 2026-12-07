@@ -1,0 +1,23 @@
+{
+ "label": "gemini_gemini-3.5-flash-lite__tools__decision_v1",
+ "model": "gemini:gemini-3.5-flash-lite",
+ "mode": "tools",
+ "prompt_version": "decision_v1",
+ "guardrail": true,
+ "ran_at": "2026-12-07T00:19:26",
+ "summary": {
+  "n": 78,
+  "violation_recall": 1.0,
+  "hard_rule_recall": 1.0,
+  "decision_accuracy": 1.0,
+  "false_reject_rate": 0.0,
+  "category_accuracy": 1.0,
+  "agent_failure_rate": 0.0,
+  "wrong_approvals_blocked_by_guardrail": 0,
+  "agent_wrong_approvals": 0,
+  "avg_tool_calls": 3.91,
+  "avg_cost_usd": 0.001922,
+  "p50_latency_ms": 1512,
+  "p95_latency_ms": 1937
+ }
+}

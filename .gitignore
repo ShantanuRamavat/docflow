@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+backend/data/
+backend/.env
+
+# Node
+node_modules/
+frontend/.next/
+frontend/.env*.local
+frontend/.env
+*.tsbuildinfo
+
+# Eval data: images and downloads stay local; private receipts never leave your machine.
+evals/data/
+evals/results/*.json
+!evals/results/.gitkeep
+
+# Tooling
+.playwright-mcp/
+.vercel
+.DS_Store
+.env
+
+# Deploy secrets you fill in locally (pushed to GitHub by deploy/push-secrets.sh)
+deploy/.secrets.env

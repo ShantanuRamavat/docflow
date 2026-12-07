@@ -1,0 +1,30 @@
+# Local stack: Postgres + API (the frontend runs with `npm run dev`).
+#   docker compose up --build
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: docflow
+      POSTGRES_PASSWORD: docflow
+      POSTGRES_DB: docflow
+    ports: ["55432:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U docflow"]
+      interval: 3s
+      retries: 20
+  api:
+    build: ./backend
+    env_file:
+      - path: ./backend/.env
+        required: false
+    environment:
+      DATABASE_URL: postgresql+psycopg://docflow:docflow@db:5432/docflow
+      STORAGE_BACKEND: local
+      LOCAL_STORAGE_DIR: /tmp/uploads
+      CORS_ORIGINS: http://localhost:3010
+    ports: ["8010:8000"]
+    depends_on:
+      db: {condition: service_healthy}
+volumes:
+  pgdata:

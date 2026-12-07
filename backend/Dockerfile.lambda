@@ -1,0 +1,16 @@
+# AWS Lambda image (production). Build single-platform without attestations, which Lambda rejects:
+#   docker buildx build --platform linux/amd64 --provenance=false -f Dockerfile.lambda -t docflow-api:lambda .
+FROM public.ecr.aws/lambda/python:3.12
+
+COPY --from=ghcr.io/astral-sh/uv:0.11 /uv /usr/local/bin/uv
+COPY pyproject.toml uv.lock /tmp/build/
+RUN cd /tmp/build \
+ && uv export --frozen --no-dev --no-hashes --no-emit-project -o requirements.txt \
+ && uv pip install --no-cache --python /var/lang/bin/python3.12 --target "${LAMBDA_TASK_ROOT}" -r requirements.txt \
+ && rm -rf /tmp/build /usr/local/bin/uv
+
+COPY app ${LAMBDA_TASK_ROOT}/app
+
+# Lambda's filesystem is read-only except /tmp.
+ENV HOME=/tmp ENV=prod PROCESS_MODE=lambda STORAGE_BACKEND=s3 LOCAL_STORAGE_DIR=/tmp/uploads
+CMD ["app.lambda_handler.handler"]

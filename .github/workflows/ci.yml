@@ -1,0 +1,92 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    defaults: {run: {working-directory: backend}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with: {enable-cache: true}
+      - run: uv sync --frozen
+      - run: uv run ruff check app tests scripts
+      - run: uv run pytest -q
+
+  frontend:
+    runs-on: ubuntu-latest
+    defaults: {run: {working-directory: frontend}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22, cache: npm, cache-dependency-path: frontend/package-lock.json}
+      - run: npm ci
+      - run: npm run lint
+      - run: npx tsc --noEmit
+      - run: npm run build
+        env: {NEXT_TELEMETRY_DISABLED: "1"}
+
+  eval-gate:
+    runs-on: ubuntu-latest
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      EVAL_MODEL: ${{ vars.EVAL_MODEL || 'gemini:gemini-3.5-flash-lite' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with: {enable-cache: true}
+      - run: uv sync --frozen --group eval
+        working-directory: backend
+
+      # Always: the full scenario set with the rules-only agent. Hard-rule recall must stay 100%.
+      - name: Decision eval (rules-only baseline)
+        run: |
+          backend/.venv/bin/python evals/run_decisions.py --model heuristic --out heuristic.json
+          backend/.venv/bin/python evals/gate.py --result heuristic.json \
+            --baseline evals/baselines/decisions_heuristic.json | tee -a $GITHUB_STEP_SUMMARY
+
+      # With a model key: the full scenario set with the real agent. Violation recall must be 100%,
+      # accuracy may not drop more than 2 points.
+      - name: Decision eval (LLM agent)
+        if: env.GEMINI_API_KEY != ''
+        run: |
+          backend/.venv/bin/python evals/run_decisions.py --model "$EVAL_MODEL" --workers 6 --out llm.json
+          if [ -f evals/baselines/decisions_llm.json ]; then
+            backend/.venv/bin/python evals/gate.py --result llm.json --baseline evals/baselines/decisions_llm.json \
+              --require-full-recall | tee -a $GITHUB_STEP_SUMMARY
+          else
+            echo "No LLM baseline committed yet; run with --update-baseline locally." >> $GITHUB_STEP_SUMMARY
+          fi
+
+      - name: Cache CORD test split
+        if: env.GEMINI_API_KEY != ''
+        uses: actions/cache@v4
+        with:
+          path: evals/data/raw
+          key: cord-v2-test-0
+      - name: Extraction eval (fixed public subset)
+        if: env.GEMINI_API_KEY != ''
+        run: |
+          mkdir -p evals/data/raw
+          [ -f evals/data/raw/cord-v2-test.parquet ] || curl -sL -o evals/data/raw/cord-v2-test.parquet \
+            https://huggingface.co/api/datasets/naver-clova-ix/cord-v2/parquet/default/test/0.parquet
+          backend/.venv/bin/python -I evals/extraction/prepare_datasets.py cord \
+            --parquet evals/data/raw/cord-v2-test.parquet --n 40
+          backend/.venv/bin/python evals/extraction/run_extraction.py --model "$EVAL_MODEL" --limit 20 --out extraction.json
+          if [ -f evals/baselines/extraction_llm.json ]; then
+            backend/.venv/bin/python evals/extraction/gate_extraction.py --result extraction.json \
+              --baseline evals/baselines/extraction_llm.json | tee -a $GITHUB_STEP_SUMMARY
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eval-results
+          path: "*.json"

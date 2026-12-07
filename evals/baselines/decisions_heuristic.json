@@ -1,0 +1,23 @@
+{
+ "label": "heuristic__tools__decision_v1",
+ "model": "heuristic",
+ "mode": "tools",
+ "prompt_version": "decision_v1",
+ "guardrail": true,
+ "ran_at": "2026-12-06T22:14:54",
+ "summary": {
+  "n": 78,
+  "violation_recall": 0.875,
+  "hard_rule_recall": 1.0,
+  "decision_accuracy": 0.9103,
+  "false_reject_rate": 0.0,
+  "category_accuracy": 1.0,
+  "agent_failure_rate": 0.0,
+  "wrong_approvals_blocked_by_guardrail": 0,
+  "agent_wrong_approvals": 7,
+  "avg_tool_calls": 4,
+  "avg_cost_usd": 0.0,
+  "p50_latency_ms": 22,
+  "p95_latency_ms": 47
+ }
+}
