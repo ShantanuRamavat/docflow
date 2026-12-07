@@ -67,7 +67,8 @@ aws iam put-role-policy --role-name "$EXEC_ROLE" --policy-name docflow-app --pol
 exists aws logs create-log-group --log-group-name "/aws/lambda/$FUNCTION" --region "$REGION" || true
 aws logs put-retention-policy --log-group-name "/aws/lambda/$FUNCTION" --retention-in-days 14 --region "$REGION"
 
-# 6. GitHub Actions deploy role via OIDC (pushes are allowed only from the main branch).
+# 6. GitHub Actions deploy role via OIDC (pushes are allowed only from the main branch). New repos send an
+#    immutable subject (repo:owner@ID/name@ID:...), older ones repo:owner/name:..., so both forms are trusted.
 OIDC_ARN="arn:aws:iam::$ACCOUNT:oidc-provider/token.actions.githubusercontent.com"
 if ! exists aws iam get-open-id-connect-provider --open-id-connect-provider-arn "$OIDC_ARN"; then
   aws iam create-open-id-connect-provider --url https://token.actions.githubusercontent.com \
@@ -76,8 +77,9 @@ fi
 DEPLOY_ROLE="$FUNCTION-github-deploy"
 TRUST="{\"Version\":\"2012-10-17\",\"Statement\":[{\"Effect\":\"Allow\",\"Principal\":{\"Federated\":\"$OIDC_ARN\"},
   \"Action\":\"sts:AssumeRoleWithWebIdentity\",\"Condition\":{
-  \"StringEquals\":{\"token.actions.githubusercontent.com:aud\":\"sts.amazonaws.com\",
-                    \"token.actions.githubusercontent.com:sub\":\"repo:$GITHUB_REPO:ref:refs/heads/main\"}}}]}"
+  \"StringEquals\":{\"token.actions.githubusercontent.com:aud\":\"sts.amazonaws.com\"},
+  \"StringLike\":{\"token.actions.githubusercontent.com:sub\":[\"repo:$GITHUB_REPO:ref:refs/heads/main\",
+                    \"repo:${GITHUB_REPO%%/*}@*/${GITHUB_REPO#*/}@*:ref:refs/heads/main\"]}}}]}"
 if ! exists aws iam get-role --role-name "$DEPLOY_ROLE"; then
   aws iam create-role --role-name "$DEPLOY_ROLE" --assume-role-policy-document "$TRUST" >/dev/null
 else
